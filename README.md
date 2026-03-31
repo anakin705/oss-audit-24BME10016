@@ -1,6 +1,4 @@
-# 🐧 The Open Source Audit — Linux Kernel
-
-> OSS NGMC Capstone Project | VITyarthi | Open Source Software Course
+# 🐧 The Open Source Audit Linux Kernel
 
 ---
 
@@ -8,10 +6,9 @@
 
 | Field | Details |
 |---|---|
-| **Student Name** | [Your Name] |
-| **Registration Number** | [Your Reg No] |
-| **Slot** | [Your Slot] |
-| **Date of Submission** | March 2026 |
+| **Student Name** | Siddharth Mahapatra |
+| **Registration Number** | 24BME10016 |
+
 
 ---
 
@@ -21,9 +18,6 @@
 **License:** GNU General Public License v2 (GPL v2)  
 **Category:** Operating System Kernel  
 **Official Site:** https://kernel.org  
-
-> *"I'm doing a (free) operating system — just a hobby, won't be big and professional like GNU."*  
-> — Linus Torvalds, August 25, 1991
 
 The Linux kernel is the most influential open-source software ever created. Torvalds posted it to a Usenet newsgroup as a student project. Today it powers 96% of the world's top web servers, all 500 of the world's fastest supercomputers, every Android phone, and most of the cloud infrastructure the internet runs on. It is maintained by approximately 4,300 developers from 500+ companies, and its GPL v2 licence — a deliberate, principled choice — ensures that all derivatives must remain free.
 
@@ -44,7 +38,7 @@ Scripts were developed and tested on **Windows 11 using Git Bash** and validated
 ## 📁 Repository Structure
 
 ```
-oss-audit-[rollnumber]/
+oss-audit-24BME10016/
 │
 ├── s1_env_chronicle.sh        # Script 1: Environment Chronicle
 ├── s2_foss_scanner.sh         # Script 2: FOSS Ecosystem Scanner
@@ -113,11 +107,6 @@ All scripts work out of the box with Git for Windows. No extra installation requ
 - Download: https://git-scm.com/download/win
 - Select **"Use Git Bash as default shell"** during installation
 
-### On Linux (Ubuntu/Debian)
-```bash
-sudo apt update
-sudo apt install git lsb-release coreutils grep gawk findutils
-```
 
 ---
 
@@ -186,16 +175,3 @@ Through this project I understood:
 
 ---
 
-## 🔗 References
-
-- Linux Kernel Official: https://kernel.org
-- GPL v2 Licence Text: https://spdx.org/licenses/GPL-2.0-only.html
-- The Document Foundation (LibreOffice): https://documentfoundation.org
-- GNU Project — Four Freedoms: https://gnu.org/philosophy/free-sw.html
-- The Cathedral and the Bazaar: https://catb.org/~esr/writings/cathedral-bazaar/
-- GNU Bash Manual: https://gnu.org/software/bash/manual
-
----
-
-*"Given enough eyeballs, all bugs are shallow."* — Eric S. Raymond, The Cathedral and the Bazaar  
-*"Software is like sex: it's better when it's free."* — Linus Torvalds
